@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bgGrad)" stroke="#334155" stroke-width="4"/>
+  <!-- Outer Shield -->
+  <path d="M128 36 L202 66 V126 C202 172 170 206 128 222 C86 206 54 172 54 126 V66 Z"
+        fill="#0F172A" stroke="url(#shieldGrad)" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Tensor Lattice Connections -->
+  <line x1="94" y1="96" x2="162" y2="96" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="94" y1="96" x2="128" y2="148" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+  <line x1="162" y1="96" x2="128" y2="148" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+  <line x1="128" y1="148" x2="128" y2="184" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tensor Nodes -->
+  <circle cx="94" cy="96" r="11" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="162" cy="96" r="11" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="128" cy="148" r="13" fill="#10B981" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="128" cy="184" r="9" fill="#22D3EE" stroke="#0F172A" stroke-width="3"/>
+  <!-- Triage Check / Scan Ring -->
+  <circle cx="166" cy="162" r="26" fill="#0F172A" stroke="#F59E0B" stroke-width="5"/>
+  <path d="M155 162 L163 170 L179 154" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

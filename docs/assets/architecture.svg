@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" width="1440" height="840">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
+    </marker>
+  </defs>
+
+  <!-- Clean Light Card Canvas -->
+  <rect x="0" y="0" width="1440" height="840" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Centered Figure Title -->
+  <text x="720" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">
+    System Architecture: Weight Triage MCP — Zero-Execution AI Artifact Forensics
+  </text>
+  <line x1="280" y1="66" x2="1160" y2="66" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Column Headers -->
+  <text x="165" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">1. CLIENT &amp; INPUTS</text>
+  <text x="510" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F766E">2. MCP CONTROL PLANE</text>
+  <text x="895" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">3. STATIC FORENSIC ENGINES</text>
+  <text x="1265" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#047857">4. ISOLATED OUTPUTS</text>
+
+  <!-- ==================== COLUMN 1: CLIENT & INPUTS ==================== -->
+  <!-- Card 1A: Operator & AI Agent -->
+  <rect x="45" y="130" width="240" height="175" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Generic Agent Bot Icon -->
+  <line x1="165" y1="148" x2="165" y2="160" stroke="#4F46E5" stroke-width="3"/>
+  <circle cx="165" cy="146" r="4.5" fill="#4F46E5"/>
+  <rect x="137" y="160" width="56" height="42" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+  <circle cx="155" cy="181" r="5" fill="#4F46E5"/>
+  <circle cx="175" cy="181" r="5" fill="#4F46E5"/>
+  <text x="165" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">AI Agent &amp; MCP Client</text>
+  <text x="165" y="253" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">IDE / Desktop / CLI Host</text>
+  <text x="165" y="275" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Requests Triage &amp; Audit</text>
+
+  <!-- Card 1B: Local Checkpoints & Docker Lab (Middle - aligns with Format Fingerprinter) -->
+  <rect x="45" y="340" width="240" height="175" rx="14" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2"/>
+  <!-- Docker-inspired Container Whale Icon -->
+  <rect x="137" y="366" width="12" height="10" rx="2" fill="#0284C7"/>
+  <rect x="152" y="366" width="12" height="10" rx="2" fill="#0284C7"/>
+  <rect x="167" y="366" width="12" height="10" rx="2" fill="#0284C7"/>
+  <rect x="152" y="354" width="12" height="10" rx="2" fill="#38BDF8" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="167" y="354" width="12" height="10" rx="2" fill="#38BDF8" stroke="#0284C7" stroke-width="1.5"/>
+  <path d="M126 380 H196 C201 380 205 385 203 392 C199 405 184 412 162 412 C140 412 126 402 126 388 Z" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <circle cx="188" cy="392" r="2.5" fill="#0284C7"/>
+  <text x="165" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Untrusted Weights &amp; Lab</text>
+  <text x="165" y="463" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Container / Local Artifacts</text>
+  <text x="165" y="485" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Checkpoints, Ollama, Test Lab</text>
+
+  <!-- Card 1C: HuggingFace Hub (Bottom - aligns with Provenance Auditor) -->
+  <rect x="45" y="550" width="240" height="190" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="165" cy="604" r="26" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <circle cx="156" cy="599" r="3.5" fill="#1F2937"/>
+  <circle cx="174" cy="599" r="3.5" fill="#1F2937"/>
+  <path d="M154 610 Q165 620 176 610" fill="none" stroke="#1F2937" stroke-width="3" stroke-linecap="round"/>
+  <text x="165" y="656" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Model Registry</text>
+  <text x="165" y="679" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">HuggingFace Hub &amp; Local Cache</text>
+  <text x="165" y="701" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Metadata &amp; Remote Configs</text>
+
+  <!-- ==================== COLUMN 2: MCP CONTROL PLANE ==================== -->
+  <rect x="365" y="130" width="290" height="610" rx="18" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+  <!-- MCP Plug / Shield Hub Icon -->
+  <circle cx="510" cy="182" r="28" fill="#0F172A" stroke="#14B8A6" stroke-width="3"/>
+  <path d="M510 163 L526 170 V184 C526 194 519 201 510 205 C501 201 494 194 494 184 V170 Z"
+        fill="none" stroke="#2DD4BF" stroke-width="3"/>
+  <circle cx="510" cy="184" r="5" fill="#10B981"/>
+  <text x="510" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A">Weight Triage MCP Server</text>
+  <text x="510" y="254" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#0F766E">Tool Router &amp; Policy Gate</text>
+
+  <!-- Inner Block 2A: Magic Fingerprinter -->
+  <rect x="390" y="278" width="240" height="96" rx="12" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2"/>
+  <circle cx="426" cy="326" r="18" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="424" cy="324" r="7" fill="none" stroke="#0F766E" stroke-width="2.5"/>
+  <line x1="429" y1="329" x2="436" y2="336" stroke="#0F766E" stroke-width="3" stroke-linecap="round"/>
+  <text x="456" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Format Fingerprinter</text>
+  <text x="456" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Magic Bytes &amp; Masquerade</text>
+
+  <!-- Inner Block 2B: Provenance Auditor -->
+  <rect x="390" y="394" width="240" height="96" rx="12" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2"/>
+  <circle cx="426" cy="442" r="18" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <path d="M417 442 L423 448 L435 436" fill="none" stroke="#B45309" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="456" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Provenance Auditor</text>
+  <text x="456" y="456" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Remote Code &amp; Config Risk</text>
+
+  <!-- Inner Block 2C: Synthetic Lab & Red-Team -->
+  <rect x="390" y="510" width="240" height="96" rx="12" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2"/>
+  <circle cx="426" cy="558" r="18" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="426" cy="558" r="9" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="426" cy="558" r="3" fill="#DC2626"/>
+  <text x="456" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Red-Team &amp; Lab Engine</text>
+  <text x="456" y="572" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Evasion Suite &amp; Safe Fixtures</text>
+
+  <!-- Inner Block 2D: Zero-Exec Guarantee Badge -->
+  <rect x="390" y="626" width="240" height="86" rx="12" fill="#0F172A" stroke="#14B8A6" stroke-width="2"/>
+  <rect x="412" y="654" width="26" height="22" rx="4" fill="#10B981"/>
+  <path d="M417 654 V648 C417 643 433 643 433 648 V654" fill="none" stroke="#34D399" stroke-width="3"/>
+  <text x="452" y="662" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Zero Code Execution</text>
+  <text x="452" y="683" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">Static Inspection Only</text>
+
+  <!-- ==================== COLUMN 3: STATIC FORENSIC ENGINES ==================== -->
+  <!-- Card 3A: Symbolic Bytecode VM (PyTorch Flame-Style Icon) -->
+  <rect x="735" y="130" width="320" height="132" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="786" cy="196" r="28" fill="#FFF7ED" stroke="#EA580C" stroke-width="2.5"/>
+  <path d="M786 174 C796 184 800 194 795 204 C792 211 780 212 777 204 C774 196 779 186 786 174 Z" fill="#F97316"/>
+  <circle cx="792" cy="180" r="3.5" fill="#EA580C"/>
+  <text x="830" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Symbolic Bytecode VM</text>
+  <text x="830" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Call-Chain Reconstruction</text>
+  <text x="830" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Archives, Nested Payloads, Arrays</text>
+
+  <!-- Card 3B: Template & Metadata Parser (GGUF) -->
+  <rect x="735" y="288" width="320" height="132" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="758" y="326" width="56" height="56" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.5"/>
+  <path d="M773 346 L782 354 L773 362" fill="none" stroke="#6D28D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="786" y1="364" x2="800" y2="364" stroke="#6D28D9" stroke-width="3" stroke-linecap="round"/>
+  <text x="830" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">GGUF &amp; Template Parser</text>
+  <text x="830" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Chat Template SSTI Audit</text>
+  <text x="830" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Gadgets, Escapes &amp; Prompt Injection</text>
+
+  <!-- Card 3C: Safetensors Structural Auditor -->
+  <rect x="735" y="446" width="320" height="132" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="786" cy="512" r="28" fill="#ECFDF5" stroke="#059669" stroke-width="2.5"/>
+  <rect x="772" y="498" width="28" height="28" rx="4" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <line x1="772" y1="512" x2="800" y2="512" stroke="#10B981" stroke-width="2.5"/>
+  <line x1="786" y1="498" x2="786" y2="526" stroke="#10B981" stroke-width="2.5"/>
+  <text x="830" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Safetensors Header Auditor</text>
+  <text x="830" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Zero-Copy Bounds Check</text>
+  <text x="830" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Offset Overlaps &amp; Trailing Payloads</text>
+
+  <!-- Card 3D: ONNX Wire Inspector -->
+  <rect x="735" y="604" width="320" height="136" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="786" cy="672" r="28" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <!-- ONNX-style 3D Hexagon Cube -->
+  <polygon points="786,652 804,662 804,682 786,692 768,682 768,662" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+  <line x1="786" y1="652" x2="786" y2="672" stroke="#2563EB" stroke-width="2"/>
+  <line x1="786" y1="672" x2="804" y2="682" stroke="#2563EB" stroke-width="2"/>
+  <line x1="786" y1="672" x2="768" y2="682" stroke="#2563EB" stroke-width="2"/>
+  <text x="830" y="656" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">ONNX Wire Inspector</text>
+  <text x="830" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Binary Graph Verification</text>
+  <text x="830" y="702" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">External Path Traversal &amp; Custom Ops</text>
+
+  <!-- ==================== COLUMN 4: ISOLATED OUTPUTS ==================== -->
+  <!-- Card 4A: Allowlist Safe Converter -->
+  <rect x="1135" y="130" width="260" height="175" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+  <circle cx="1265" cy="182" r="26" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <path d="M1253 182 H1277 M1270 175 L1277 182 L1270 189" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1265" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Allowlist Safe Converter</text>
+  <text x="1265" y="255" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Pre-Flight Policy Gate</text>
+  <text x="1265" y="276" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Blocks Malicious, Migrates Clean</text>
+
+  <!-- Card 4B: Verified Safetensors -->
+  <rect x="1135" y="355" width="260" height="160" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <circle cx="1265" cy="404" r="25" fill="#059669"/>
+  <path d="M1254 404 L1262 412 L1277 397" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1265" y="454" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#064E3B">Verified Safetensors</text>
+  <text x="1265" y="476" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#047857">Zero-Copy Safe Weights</text>
+  <text x="1265" y="496" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#065F46">Post-Write Integrity Checked</text>
+
+  <!-- Card 4C: Risk Verdict & AIBOM -->
+  <rect x="1135" y="550" width="260" height="190" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <rect x="1243" y="572" width="44" height="52" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="2.5"/>
+  <line x1="1253" y1="588" x2="1277" y2="588" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="1253" y1="599" x2="1277" y2="599" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="1253" y1="610" x2="1269" y2="610" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="1265" y="652" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">AIBOM &amp; Triage Report</text>
+  <text x="1265" y="675" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Cryptographic Inventory</text>
+  <text x="1265" y="698" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Verdict, Evidence &amp; Receipt</text>
+
+  <!-- ==================== CONNECTORS & STEP BADGES (IN GUTTERS) ==================== -->
+  <!-- Col 1 -> Col 2 (Zero crossing lines!) -->
+  <path d="M285 215 L360 215" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="322" cy="215" r="12" fill="#0F172A"/>
+  <text x="322" y="219" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+
+  <path d="M285 426 L325 426 L325 326 L385 326" fill="none" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <circle cx="325" cy="376" r="12" fill="#0284C7"/>
+  <text x="325" y="380" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+
+  <path d="M285 645 L325 645 L325 442 L385 442" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="325" cy="544" r="12" fill="#D97706"/>
+  <text x="325" y="548" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+
+  <!-- Col 2 -> Col 3 (Trunk at x=695) -->
+  <line x1="655" y1="435" x2="695" y2="435" stroke="#0284C7" stroke-width="2.5"/>
+  <line x1="695" y1="196" x2="695" y2="672" stroke="#0284C7" stroke-width="2.5"/>
+  <line x1="695" y1="196" x2="730" y2="196" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="695" y1="354" x2="730" y2="354" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="695" y1="512" x2="730" y2="512" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="695" y1="672" x2="730" y2="672" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <circle cx="695" cy="435" r="12" fill="#1D4ED8"/>
+  <text x="695" y="439" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+
+  <!-- Col 3 -> Col 4 (Trunk at x=1095) -->
+  <line x1="1055" y1="196" x2="1095" y2="196" stroke="#059669" stroke-width="2.5"/>
+  <line x1="1055" y1="354" x2="1095" y2="354" stroke="#475569" stroke-width="2"/>
+  <line x1="1055" y1="512" x2="1095" y2="512" stroke="#475569" stroke-width="2"/>
+  <line x1="1055" y1="672" x2="1095" y2="672" stroke="#475569" stroke-width="2"/>
+  <line x1="1095" y1="196" x2="1095" y2="672" stroke="#475569" stroke-width="2.5"/>
+  <line x1="1095" y1="215" x2="1130" y2="215" stroke="#059669" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <line x1="1095" y1="645" x2="1130" y2="645" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="1095" cy="285" r="12" fill="#059669"/>
+  <text x="1095" y="289" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">5</text>
+
+  <!-- Col 4 Vertical Flow: Converter -> Verified Safetensors -> AIBOM -->
+  <line x1="1265" y1="305" x2="1265" y2="350" stroke="#059669" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <circle cx="1265" cy="324" r="10" fill="#059669"/>
+  <text x="1265" y="328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">6</text>
+
+  <line x1="1265" y1="515" x2="1265" y2="545" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Footer Legend -->
+  <rect x="45" y="772" width="1350" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="720" y="799" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">
+    Flow: [1] Agent Triage Call  •  [2] Magic-Byte Routing  •  [3] Provenance Audit  •  [4] Static Parallel Analyzers  •  [5] Allowlist Pre-Flight Gate  •  [6] Verified Weights &amp; AIBOM
+  </text>
+</svg>
