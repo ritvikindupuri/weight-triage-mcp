@@ -17,7 +17,6 @@
   </text>
 
   <!-- ==================== EXTERNAL ACTORS (LEFT: Security Team) ==================== -->
-  <!-- Generic Users Line-Art Icon (like reference) -->
   <g stroke="#1E293B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="52" cy="364" r="9"/>
     <path d="M36 392 C36 380 68 380 68 392"/>
@@ -30,39 +29,33 @@
 
   <!-- ==================== OUTER SYSTEM BOUNDARY ==================== -->
   <rect x="128" y="62" width="1400" height="824" fill="none" stroke="#64748B" stroke-width="1.5"/>
-  <!-- Top-left Outer Header Badge -->
   <rect x="136" y="70" width="28" height="22" rx="4" fill="#0F172A"/>
   <path d="M150 74 L158 77 V82 C158 86 154 89 150 90 C146 89 142 86 142 82 V77 Z" fill="none" stroke="#10B981" stroke-width="2"/>
   <text x="172" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Weight Triage Local Runtime</text>
 
   <!-- ==================== GREEN WORKSPACE / CLIENT CONTAINER ==================== -->
   <rect x="150" y="106" width="430" height="534" fill="none" stroke="#2E7D32" stroke-width="1.75"/>
-  <!-- Top-left Workspace Badge -->
   <rect x="150" y="106" width="24" height="24" fill="#6D28D9"/>
   <rect x="156" y="112" width="12" height="12" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
   <text x="182" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#2E7D32">MCP Host &amp; Local Workspace</text>
 
-  <!-- Node: Zero-Exec Guard (Top-Left inside Green Box) -->
+  <!-- Node: Static Guardrail (Top-Left inside Green Box) -->
   <rect x="220" y="156" width="46" height="46" rx="6" fill="#DC2626"/>
   <path d="M243 166 L256 171 V180 C256 187 250 192 243 194 C236 192 230 187 230 180 V171 Z" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
   <line x1="238" y1="179" x2="248" y2="179" stroke="#FFFFFF" stroke-width="2.2"/>
   <text x="243" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Static Guardrail</text>
   <text x="243" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">zero untrusted execution</text>
 
-  <!-- Node: Local Checkpoints & Docker Lab (Top-Right inside Green Box) -->
-  <rect x="442" y="156" width="46" height="46" rx="6" fill="#0284C7"/>
-  <!-- White Docker Whale Glyph -->
-  <rect x="453" y="171" width="6" height="5" fill="#FFFFFF"/>
-  <rect x="461" y="171" width="6" height="5" fill="#FFFFFF"/>
-  <rect x="469" y="171" width="6" height="5" fill="#FFFFFF"/>
-  <rect x="461" y="164" width="6" height="5" fill="#FFFFFF"/>
-  <path d="M449 178 H480 C482 178 483 181 482 184 C480 190 473 193 464 193 C454 193 449 188 449 182 Z" fill="#FFFFFF"/>
-  <text x="465" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Local Artifacts</text>
+  <!-- Node: Local Artifacts (Official Docker Icon) -->
+  <rect x="442" y="156" width="46" height="46" rx="6" fill="#2496ED"/>
+  <svg x="450" y="164" width="30" height="30" viewBox="0 0 24 24">
+    <path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" fill="#FFFFFF"/>
+  </svg>
+  <text x="465" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Docker &amp; Local Cache</text>
   <text x="465" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">containers, Ollama, checkpoints</text>
 
-  <!-- Node: AI Agent & MCP Client (Center inside Green Box) -->
+  <!-- Node: AI Agent (Generic Bot Icon) -->
   <rect x="330" y="346" width="50" height="50" rx="8" fill="#EA580C"/>
-  <!-- Generic Bot/Agent White Glyph -->
   <rect x="342" y="361" width="26" height="20" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
   <circle cx="350" cy="371" r="2.2" fill="#FFFFFF"/>
   <circle cx="360" cy="371" r="2.2" fill="#FFFFFF"/>
@@ -70,14 +63,13 @@
   <text x="392" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">AI Agent</text>
   <text x="392" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">IDE, Desktop, or CLI Host</text>
 
-  <!-- Inner Shaded Sandbox Box (like Strands Box sandbox in reference) -->
+  <!-- Inner Shaded Sandbox Box -->
   <rect x="172" y="468" width="386" height="148" fill="#E6F4FA" stroke="#0972D3" stroke-width="1.5"/>
   <rect x="172" y="468" width="22" height="22" fill="#0972D3"/>
   <rect x="178" y="476" width="10" height="8" rx="1" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
   <path d="M180 476 V473 C180 471 186 471 186 473 V476" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
   <text x="202" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0972D3">Allowlist Conversion Sandbox (isolated tensor extraction)</text>
 
-  <!-- Inside Sandbox: Tensor Extractor Icon + Label -->
   <g transform="translate(278, 526)">
     <polygon points="18,2 34,10 34,26 18,34 2,26 2,10" fill="none" stroke="#1E293B" stroke-width="2"/>
     <path d="M12 18 L16 22 L24 14" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -96,24 +88,24 @@
   <text x="725" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Format Fingerprinter</text>
   <text x="725" y="238" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">magic bytes &amp; masquerade</text>
 
-  <!-- Node: Model Registry / HuggingFace Hub -->
-  <rect x="926" y="156" width="46" height="46" rx="6" fill="#D97706"/>
-  <circle cx="949" cy="179" r="13" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
-  <circle cx="944" cy="176" r="1.8" fill="#FFFFFF"/>
-  <circle cx="954" cy="176" r="1.8" fill="#FFFFFF"/>
-  <path d="M943 183 Q949 188 955 183" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-  <text x="949" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Model Registry</text>
+  <!-- Node: Hugging Face Hub (Official HuggingFace Icon) -->
+  <rect x="926" y="156" width="46" height="46" rx="6" fill="#1F2937"/>
+  <svg x="933" y="163" width="32" height="32" viewBox="0 0 24 24">
+    <path d="M12.025 1.13c-5.77 0-10.449 4.647-10.449 10.378 0 1.112.178 2.181.503 3.185.064-.222.203-.444.416-.577a.96.96 0 0 1 .524-.15c.293 0 .584.124.84.284.278.173.48.408.71.694.226.282.458.611.684.951v-.014c.017-.324.106-.622.264-.874s.403-.487.762-.543c.3-.047.596.06.787.203s.31.313.4.467c.15.257.212.468.233.542.01.026.653 1.552 1.657 2.54.616.605 1.01 1.223 1.082 1.912.055.537-.096 1.059-.38 1.572.637.121 1.294.187 1.967.187.657 0 1.298-.063 1.921-.178-.287-.517-.44-1.041-.384-1.581.07-.69.465-1.307 1.081-1.913 1.004-.987 1.647-2.513 1.657-2.539.021-.074.083-.285.233-.542.09-.154.208-.323.4-.467a1.08 1.08 0 0 1 .787-.203c.359.056.604.29.762.543s.247.55.265.874v.015c.225-.34.457-.67.683-.952.23-.286.432-.52.71-.694.257-.16.547-.284.84-.285a.97.97 0 0 1 .524.151c.228.143.373.388.43.625l.006.04a10.3 10.3 0 0 0 .534-3.273c0-5.731-4.678-10.378-10.449-10.378M8.327 6.583a1.5 1.5 0 0 1 .713.174 1.487 1.487 0 0 1 .617 2.013c-.183.343-.762-.214-1.102-.094-.38.134-.532.914-.917.71a1.487 1.487 0 0 1 .69-2.803m7.486 0a1.487 1.487 0 0 1 .689 2.803c-.385.204-.536-.576-.916-.71-.34-.12-.92.437-1.103.094a1.487 1.487 0 0 1 .617-2.013 1.5 1.5 0 0 1 .713-.174m-10.68 1.55a.96.96 0 1 1 0 1.921.96.96 0 0 1 0-1.92m13.838 0a.96.96 0 1 1 0 1.92.96.96 0 0 1 0-1.92M8.489 11.458c.588.01 1.965 1.157 3.572 1.164 1.607-.007 2.984-1.155 3.572-1.164.196-.003.305.12.305.454 0 .886-.424 2.328-1.563 3.202-.22-.756-1.396-1.366-1.63-1.32q-.011.001-.02.006l-.044.026-.01.008-.03.024q-.018.017-.035.036l-.032.04a1 1 0 0 0-.058.09l-.014.025q-.049.088-.11.19a1 1 0 0 1-.083.116 1.2 1.2 0 0 1-.173.18q-.035.029-.075.058a1.3 1.3 0 0 1-.251-.243 1 1 0 0 1-.076-.107c-.124-.193-.177-.363-.337-.444-.034-.016-.104-.008-.2.022q-.094.03-.216.087-.06.028-.125.063l-.13.074q-.067.04-.136.086a3 3 0 0 0-.135.096 3 3 0 0 0-.26.219 2 2 0 0 0-.12.121 2 2 0 0 0-.106.128l-.002.002a2 2 0 0 0-.09.132l-.001.001a1.2 1.2 0 0 0-.105.212q-.013.036-.024.073c-1.139-.875-1.563-2.317-1.563-3.203 0-.334.109-.457.305-.454m.836 10.354c.824-1.19.766-2.082-.365-3.194-1.13-1.112-1.789-2.738-1.789-2.738s-.246-.945-.806-.858-.97 1.499.202 2.362c1.173.864-.233 1.45-.685.64-.45-.812-1.683-2.896-2.322-3.295s-1.089-.175-.938.647 2.822 2.813 2.562 3.244-1.176-.506-1.176-.506-2.866-2.567-3.49-1.898.473 1.23 2.037 2.16c1.564.932 1.686 1.178 1.464 1.53s-3.675-2.511-4-1.297c-.323 1.214 3.524 1.567 3.287 2.405-.238.839-2.71-1.587-3.216-.642-.506.946 3.49 2.056 3.522 2.064 1.29.33 4.568 1.028 5.713-.624m5.349 0c-.824-1.19-.766-2.082.365-3.194 1.13-1.112 1.789-2.738 1.789-2.738s.246-.945.806-.858.97 1.499-.202 2.362c-1.173.864.233 1.45.685.64.451-.812 1.683-2.896 2.322-3.295s1.089-.175.938.647-2.822 2.813-2.562 3.244 1.176-.506 1.176-.506 2.866-2.567 3.49-1.898-.473 1.23-2.037 2.16c-1.564.932-1.686 1.178-1.464 1.53s3.675-2.511 4-1.297c.323 1.214-3.524 1.567-3.287 2.405.238.839 2.71-1.587 3.216-.642.506.946-3.49 2.056-3.522 2.064-1.29.33-4.568 1.028-5.713-.624" fill="#FFD21E"/>
+  </svg>
+  <text x="949" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Hugging Face Hub</text>
   <text x="949" y="238" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">remote config &amp; trust hooks</text>
 
   <!-- ==================== CENTER-MIDDLE DASHED BOX: MCP Control Plane ==================== -->
   <rect x="618" y="324" width="440" height="316" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
   <text x="630" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Triage gateway &amp; self-test</text>
 
-  <!-- Node: Weight Triage MCP Gateway -->
-  <rect x="702" y="366" width="46" height="46" rx="6" fill="#7C3AED"/>
-  <path d="M715 377 L721 389 L715 401 M735 377 L729 389 L735 401" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="725" cy="389" r="3" fill="#FFFFFF"/>
-  <text x="760" y="385" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Weight Triage Gateway</text>
+  <!-- Node: Weight Triage MCP Gateway (Official Model Context Protocol Icon) -->
+  <rect x="702" y="366" width="46" height="46" rx="6" fill="#0F172A"/>
+  <svg x="711" y="375" width="28" height="28" viewBox="0 0 24 24">
+    <path d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245" fill="#FFFFFF"/>
+  </svg>
+  <text x="760" y="385" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Weight Triage MCP Gateway</text>
   <text x="760" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">single entry for triage &amp; audit tools</text>
 
   <!-- Node: Adversarial Red-Team Self-Test -->
@@ -128,20 +120,23 @@
   <rect x="1098" y="106" width="406" height="534" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
   <text x="1110" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Static forensic analyzers</text>
 
-  <!-- Node 3A: Symbolic Bytecode VM (Top-Left) -->
-  <rect x="1182" y="164" width="46" height="46" rx="6" fill="#EA580C"/>
-  <path d="M1205 172 C1212 179 1215 186 1211 193 C1209 198 1200 198 1198 193 C1196 187 1200 180 1205 172 Z" fill="#FFFFFF"/>
+  <!-- Node 3A: Symbolic Bytecode VM (Official PyTorch Icon) -->
+  <rect x="1182" y="164" width="46" height="46" rx="6" fill="#EE4C2C"/>
+  <svg x="1191" y="173" width="28" height="28" viewBox="0 0 24 24">
+    <path d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z" fill="#FFFFFF"/>
+  </svg>
   <text x="1205" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Symbolic Bytecode VM</text>
   <text x="1205" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">call chains &amp; nested payloads</text>
 
-  <!-- Node 3B: GGUF & Template Audit (Top-Right) -->
-  <rect x="1374" y="164" width="46" height="46" rx="6" fill="#6366F1"/>
-  <path d="M1387 179 L1394 186 L1387 193" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="1397" y1="194" x2="1408" y2="194" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Node 3B: GGUF & Template Audit (Official Ollama Icon) -->
+  <rect x="1374" y="164" width="46" height="46" rx="6" fill="#1E293B"/>
+  <svg x="1382" y="172" width="30" height="30" viewBox="0 0 24 24">
+    <path d="M16.361 10.26a.894.894 0 0 0-.558.47l-.072.148.001.207c0 .193.004.217.059.353.076.193.152.312.291.448.24.238.51.3.872.205a.86.86 0 0 0 .517-.436.752.752 0 0 0 .08-.498c-.064-.453-.33-.782-.724-.897a1.06 1.06 0 0 0-.466 0zm-9.203.005c-.305.096-.533.32-.65.639a1.187 1.187 0 0 0-.06.52c.057.309.31.59.598.667.362.095.632.033.872-.205.14-.136.215-.255.291-.448.055-.136.059-.16.059-.353l.001-.207-.072-.148a.894.894 0 0 0-.565-.472 1.02 1.02 0 0 0-.474.007Zm4.184 2c-.131.071-.223.25-.195.383.031.143.157.288.353.407.105.063.112.072.117.136.004.038-.01.146-.029.243-.02.094-.036.194-.036.222.002.074.07.195.143.253.064.052.076.054.255.059.164.005.198.001.264-.03.169-.082.212-.234.15-.525-.052-.243-.042-.28.087-.355.137-.08.281-.219.324-.314a.365.365 0 0 0-.175-.48.394.394 0 0 0-.181-.033c-.126 0-.207.03-.355.124l-.085.053-.053-.032c-.219-.13-.259-.145-.391-.143a.396.396 0 0 0-.193.032zm.39-2.195c-.373.036-.475.05-.654.086-.291.06-.68.195-.951.328-.94.46-1.589 1.226-1.787 2.114-.04.176-.045.234-.045.53 0 .294.005.357.043.524.264 1.16 1.332 2.017 2.714 2.173.3.033 1.596.033 1.896 0 1.11-.125 2.064-.727 2.493-1.571.114-.226.169-.372.22-.602.039-.167.044-.23.044-.523 0-.297-.005-.355-.045-.531-.288-1.29-1.539-2.304-3.072-2.497a6.873 6.873 0 0 0-.855-.031zm.645.937a3.283 3.283 0 0 1 1.44.514c.223.148.537.458.671.662.166.251.26.508.303.82.02.143.01.251-.043.482-.08.345-.332.705-.672.957a3.115 3.115 0 0 1-.689.348c-.382.122-.632.144-1.525.138-.582-.006-.686-.01-.853-.042-.57-.107-1.022-.334-1.35-.68-.264-.28-.385-.535-.45-.946-.03-.192.025-.509.137-.776.136-.326.488-.73.836-.963.403-.269.934-.46 1.422-.512.187-.02.586-.02.773-.002zm-5.503-11a1.653 1.653 0 0 0-.683.298C5.617.74 5.173 1.666 4.985 2.819c-.07.436-.119 1.04-.119 1.503 0 .544.064 1.24.155 1.721.02.107.031.202.023.208a8.12 8.12 0 0 1-.187.152 5.324 5.324 0 0 0-.949 1.02 5.49 5.49 0 0 0-.94 2.339 6.625 6.625 0 0 0-.023 1.357c.091.78.325 1.438.727 2.04l.13.195-.037.064c-.269.452-.498 1.105-.605 1.732-.084.496-.095.629-.095 1.294 0 .67.009.803.088 1.266.095.555.288 1.143.503 1.534.071.128.243.393.264.407.007.003-.014.067-.046.141a7.405 7.405 0 0 0-.548 1.873c-.062.417-.071.552-.071.991 0 .56.031.832.148 1.279L3.42 24h1.478l-.05-.091c-.297-.552-.325-1.575-.068-2.597.117-.472.25-.819.498-1.296l.148-.29v-.177c0-.165-.003-.184-.057-.293a.915.915 0 0 0-.194-.25 1.74 1.74 0 0 1-.385-.543c-.424-.92-.506-2.286-.208-3.451.124-.486.329-.918.544-1.154a.787.787 0 0 0 .223-.531c0-.195-.07-.355-.224-.522a3.136 3.136 0 0 1-.817-1.729c-.14-.96.114-2.005.69-2.834.563-.814 1.353-1.336 2.237-1.475.199-.033.57-.028.776.01.226.04.367.028.512-.041.179-.085.268-.19.374-.431.093-.215.165-.333.36-.576.234-.29.46-.489.822-.729.413-.27.884-.467 1.352-.561.17-.035.25-.04.569-.04.319 0 .398.005.569.04a4.07 4.07 0 0 1 1.914.997c.117.109.398.457.488.602.034.057.095.177.132.267.105.241.195.346.374.43.14.068.286.082.503.045.343-.058.607-.053.943.016 1.144.23 2.14 1.173 2.581 2.437.385 1.108.276 2.267-.296 3.153-.097.15-.193.27-.333.419-.301.322-.301.722-.001 1.053.493.539.801 1.866.708 3.036-.062.772-.26 1.463-.533 1.854a2.096 2.096 0 0 1-.224.258.916.916 0 0 0-.194.25c-.054.109-.057.128-.057.293v.178l.148.29c.248.476.38.823.498 1.295.253 1.008.231 2.01-.059 2.581a.845.845 0 0 0-.044.098c0 .006.329.009.732.009h.73l.02-.074.036-.134c.019-.076.057-.3.088-.516.029-.217.029-1.016 0-1.258-.11-.875-.295-1.57-.597-2.226-.032-.074-.053-.138-.046-.141.008-.005.057-.074.108-.152.376-.569.607-1.284.724-2.228.031-.26.031-1.378 0-1.628-.083-.645-.182-1.082-.348-1.525a6.083 6.083 0 0 0-.329-.7l-.038-.064.131-.194c.402-.604.636-1.262.727-2.04a6.625 6.625 0 0 0-.024-1.358 5.512 5.512 0 0 0-.939-2.339 5.325 5.325 0 0 0-.95-1.02 8.097 8.097 0 0 1-.186-.152.692.692 0 0 1 .023-.208c.208-1.087.201-2.443-.017-3.503-.19-.924-.535-1.658-.98-2.082-.354-.338-.716-.482-1.15-.455-.996.059-1.8 1.205-2.116 3.01a6.805 6.805 0 0 0-.097.726c0 .036-.007.066-.015.066a.96.96 0 0 1-.149-.078A4.857 4.857 0 0 0 12 3.03c-.832 0-1.687.243-2.456.698a.958.958 0 0 1-.148.078c-.008 0-.015-.03-.015-.066a6.71 6.71 0 0 0-.097-.725C8.997 1.392 8.337.319 7.46.048a2.096 2.096 0 0 0-.585-.041Zm.293 1.402c.248.197.523.759.682 1.388.03.113.06.244.069.292.007.047.026.152.041.233.067.365.098.76.102 1.24l.002.475-.12.175-.118.178h-.278c-.324 0-.646.041-.954.124l-.238.06c-.033.007-.038-.003-.057-.144a8.438 8.438 0 0 1 .016-2.323c.124-.788.413-1.501.696-1.711.067-.05.079-.049.157.013zm9.825-.012c.17.126.358.46.498.888.28.854.36 2.028.212 3.145-.019.14-.024.151-.057.144l-.238-.06a3.693 3.693 0 0 0-.954-.124h-.278l-.119-.178-.119-.175.002-.474c.004-.669.066-1.19.214-1.772.157-.623.434-1.185.68-1.382.078-.062.09-.063.159-.012z" fill="#FFFFFF"/>
+  </svg>
   <text x="1397" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">GGUF &amp; Template Audit</text>
   <text x="1397" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">SSTI &amp; prompt injection</text>
 
-  <!-- Node 3C: Safetensors Verifier (Bottom-Left) -->
+  <!-- Node 3C: Safetensors Verifier -->
   <rect x="1182" y="394" width="46" height="46" rx="6" fill="#059669"/>
   <rect x="1193" y="405" width="24" height="24" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
   <line x1="1193" y1="417" x2="1217" y2="417" stroke="#FFFFFF" stroke-width="2"/>
@@ -149,12 +144,11 @@
   <text x="1205" y="460" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Safetensors Auditor</text>
   <text x="1205" y="476" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">bounds, overlaps &amp; trailing bytes</text>
 
-  <!-- Node 3D: ONNX Wire Inspector (Bottom-Right) -->
-  <rect x="1374" y="394" width="46" height="46" rx="6" fill="#2563EB"/>
-  <polygon points="1397,403 1409,410 1409,424 1397,431 1385,424 1385,410" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-  <line x1="1397" y1="403" x2="1397" y2="417" stroke="#FFFFFF" stroke-width="1.8"/>
-  <line x1="1397" y1="417" x2="1409" y2="424" stroke="#FFFFFF" stroke-width="1.8"/>
-  <line x1="1397" y1="417" x2="1385" y2="424" stroke="#FFFFFF" stroke-width="1.8"/>
+  <!-- Node 3D: ONNX Wire Inspector (Official ONNX Icon) -->
+  <rect x="1374" y="394" width="46" height="46" rx="6" fill="#005CED"/>
+  <svg x="1382" y="402" width="30" height="30" viewBox="0 0 24 24">
+    <path d="M23.0325 11.2963c-.0503 0-.1006 0-.1508.0126l-4.021-7.4387c.0754-.1383.1131-.289.1131-.4524 0-.5403-.4398-.9675-.9675-.9675-.2765 0-.5278.113-.7037.3015L9.286 1.156C9.2357.6785 8.821.3016 8.3184.3016c-.5277 0-.9675.4398-.9675.9675 0 .1634.0377.3141.113.4524l-6.245 8.9591c-.0753-.0251-.1633-.0377-.2513-.0377-.5403 0-.9675.4398-.9675.9676 0 .5403.4398.9675.9675.9675h.0377l3.3676 8.3309c-.0503.1257-.088.2639-.088.402 0 .5404.4398.9676.9676.9676.2764 0 .5277-.113.7036-.3015l10.1152.9926c.1005.4273.49.7288.9424.7288.5403 0 .9676-.4398.9676-.9675 0-.2388-.088-.465-.2262-.6283l5.1141-8.8712c.0503.0126.1005.0126.1634.0126.5403 0 .9675-.4398.9675-.9676 0-.5403-.4272-.98-.9675-.98zM17.2272 4.021c.1131.1508.2765.264.4524.3267l-1.533 11.5728c-.1005.0252-.1885.0503-.2764.1005L7.4513 8.708c.0251-.0754.0377-.1634.0377-.2514 0-.0628-.0126-.1256-.0126-.1884zm4.8754 8.5068l-5.177 3.556a1.105 1.105 0 0 0-.1256-.0753L18.3455 4.335h.0126l3.9456 7.288c-.1508.1759-.2388.3895-.2388.6408 0 .1005.0126.1885.0377.2638zM6.3832 7.5016c-.4649.0754-.8293.4775-.8293.955v.0628l-3.4555 2.0481 5.378-7.7026zm.3519 1.91c.1256-.0252.2513-.088.3518-.1634l8.356 7.2628c-.0377.113-.0628.2262-.0628.3518v.0503l-9.311 3.845c-.1382-.201-.3518-.3518-.6031-.402zm8.8963 8.1172c.1257.1382.3016.2513.5026.289l.465 4.046c-.201.1006-.3519.264-.4524.4524l-9.8136-.955zm1.1435.2136c.3267-.1633.5403-.49.5403-.867 0-.088-.0126-.1634-.0377-.2513l4.7372-3.2545-4.8 8.331zm.2513-14.3497l-9.889 4.31-.1131-.0755 1.2565-5.3906h.0377c.3393 0 .6409-.1759.8168-.4397l7.891 1.5706zM1.935 11.6105c0-.0629-.0126-.1257-.0126-.1885l3.9079-2.2995c.0754.0754.1633.1508.2638.201L4.8252 20.243l-3.2043-7.9036c.1885-.176.3142-.4398.3142-.7288Z" fill="#FFFFFF"/>
+  </svg>
   <text x="1397" y="460" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">ONNX Wire Inspector</text>
   <text x="1397" y="476" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">path traversal &amp; custom ops</text>
 
@@ -162,7 +156,6 @@
   <rect x="150" y="672" width="1354" height="192" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
   <text x="162" y="691" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Remediation, inventory &amp; evidence outputs</text>
 
-  <!-- 5 Evenly Spaced Output Nodes -->
   <!-- Output 1: Pre-Flight Policy Gate -->
   <rect x="262" y="716" width="44" height="44" rx="6" fill="#E11D48"/>
   <path d="M284 724 L297 729 V738 C297 745 291 750 284 752 C277 750 271 745 271 738 V729 Z" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
@@ -192,14 +185,14 @@
   <text x="1088" y="780" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Triage &amp; Call Chains</text>
   <text x="1088" y="796" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">decompiled evidence &amp; rules</text>
 
-  <!-- Output 5: Synthetic Test Lab -->
+  <!-- Output 5: Synthetic Test Lab (Official Docker Icon) -->
   <rect x="1334" y="716" width="44" height="44" rx="6" fill="#0284C7"/>
-  <rect x="1344" y="730" width="24" height="18" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-  <path d="M1352 735 L1360 739 L1352 743 Z" fill="#FFFFFF"/>
+  <svg x="1342" y="724" width="28" height="28" viewBox="0 0 24 24">
+    <path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" fill="#FFFFFF"/>
+  </svg>
   <text x="1356" y="780" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Synthetic Test Lab</text>
   <text x="1356" y="796" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">harmless mock-attack fixtures</text>
 
-  <!-- Bottom Descriptive Caption Inside Output Box (like reference) -->
   <text x="827" y="838" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">
     Every inspection runs strictly statically without executing model payloads. Clean checkpoints pass the allowlist gate to Verified Safetensors; flagged artifacts emit decompiled evidence and an AIBOM.
   </text>
@@ -211,33 +204,33 @@
   <rect x="176" y="360" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="187" y="375" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
 
-  <!-- [2] AI Agent <-> Static Guardrail & Local Artifacts (dashed policy/read check) -->
+  <!-- [2] AI Agent <-> Static Guardrail & Local Artifacts -->
   <path d="M342 346 V290 H243 V248" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
   <path d="M368 346 V290 H465 V248" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
   <rect x="344" y="279" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="355" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
 
-  <!-- [3] AI Agent -> Format Fingerprinter (exits top-right of AI Agent, zero crossings!) -->
+  <!-- [3] AI Agent -> Format Fingerprinter -->
   <path d="M380 354 H544 V179 H696" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
   <rect x="610" y="168" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="621" y="183" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
 
-  <!-- [4] Format Fingerprinter -> Model Registry -->
+  <!-- [4] Format Fingerprinter -> Hugging Face Hub -->
   <line x1="748" y1="179" x2="920" y2="179" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
   <rect x="823" y="168" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="834" y="183" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
 
-  <!-- [5] AI Agent -> Weight Triage Gateway -->
+  <!-- [5] AI Agent -> Weight Triage MCP Gateway -->
   <path d="M380 389 H696" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
   <rect x="570" y="378" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="581" y="393" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
 
-  <!-- [6] Weight Triage Gateway <-> Red-Team Evasion Suite -->
+  <!-- [6] Weight Triage MCP Gateway <-> Red-Team Evasion Suite -->
   <line x1="725" y1="417" x2="725" y2="508" stroke="#334155" stroke-width="1.6" marker-start="url(#arrStart)" marker-end="url(#arr)"/>
   <rect x="714" y="452" width="22" height="22" rx="4" fill="#0972D3"/>
   <text x="725" y="467" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">6</text>
 
-  <!-- [7] Weight Triage Gateway -> Static Forensic Analyzers parallel bus (y=320) -->
+  <!-- [7] Weight Triage MCP Gateway -> Static Forensic Analyzers parallel bus -->
   <path d="M748 389 H1078 V320 H1397" fill="none" stroke="#334155" stroke-width="1.6"/>
   <line x1="1205" y1="320" x2="1205" y2="262" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
   <line x1="1397" y1="320" x2="1397" y2="262" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
