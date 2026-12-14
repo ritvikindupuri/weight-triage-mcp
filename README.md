@@ -49,16 +49,16 @@ Unlike naive scanners that dump raw JSON warnings or unsafe loaders that deseria
 
 ### Step-by-Step Architecture Flow
 
-1. **[1] Agent Triage Call:** An operator or AI coding agent sends a structured MCP tool request (`inspect_model_artifact`, `decompile_pickle_payload`, `audit_hf_model_provenance`, `convert_to_safe_format`, or `run_redteam_self_test`) to the **Weight Triage MCP Server** over `stdio` or `streamable-http`.
-2. **[2] Magic-Byte Routing:** Local model checkpoints, Ollama blobs, container lab directories, or synthetic test fixtures are read as raw byte streams (never loaded or executed) by the **Format Fingerprinter**, which resolves true binary format vs. file extension and flags masquerading.
-3. **[3] Provenance Audit:** For model repositories (local snapshots or remote HuggingFace Hub registries), the **Provenance Auditor** inspects repository configuration maps, custom code hooks, chat templates, and weight format posture without downloading gigabytes of binary weights.
-4. **[4] Static Parallel Analyzers:** Depending on the detected format, the control plane dispatches the stream to the specialized zero-execution engine:
-   * **Symbolic Bytecode VM** reconstructs call expressions and unwraps compressed/encoded nested payloads.
-   * **GGUF & Template Parser** extracts metadata KV pairs and folds/audits chat template ASTs for SSTI and injection strings.
-   * **Safetensors Header Auditor** verifies byte-offset alignment, detects overlapping tensor spans, and flags trailing payload gaps.
-   * **ONNX Wire Inspector** decodes graph nodes and tensor external data references for path traversal and custom operators.
-5. **[5] Allowlist Pre-Flight Gate:** If remediation is requested, findings flow into the **Allowlist Safe Converter**. Any artifact with `MALICIOUS`, `SUSPICIOUS`, or non-allowlisted call chains is blocked pre-flight; clean checkpoints pass into an isolated tensor-reconstruction unpickler restricted strictly to tensor/storage primitives.
-6. **[6] Verified Weights & AIBOM:** Extracted tensors are written to zero-copy **Verified Safetensors**, immediately re-audited by the Safetensors Header Auditor for structural integrity, and paired with a SHA-256 **AIBOM & Triage Report** recording source/target digests, risk score, and forensic evidence.
+1. **[1] Operator Request:** The **Security Team** initiates an inspection, repository audit, or checkpoint migration request through their **AI Agent** inside the local **MCP Host & Workspace**.
+2. **[2] Static Guardrail & Local Artifacts:** Before touching any model weights, the agent operates under the **Static Guardrail** (enforcing zero untrusted execution) and resolves local files from containers, Ollama blobs, or checkpoint directories.
+3. **[3] Format Fingerprinting:** Raw file headers are inspected by the **Format Fingerprinter** to verify true binary magic bytes and catch file-extension masquerading (such as pickle payloads renamed to `.safetensors`).
+4. **[4] Registry Provenance Audit:** For full model repositories or remote HuggingFace identifiers, the **Model Registry** check inspects configuration mappings, `trust_remote_code` hooks, and chat templates without downloading full model weights.
+5. **[5] MCP Control Plane Dispatch:** Tool calls enter the **Weight Triage Gateway**, which acts as the single validated control plane routing triage, directory scanning, and remediation requests.
+6. **[6] Adversarial Self-Verification:** The gateway continuously validates its own detection coverage against the **Red-Team Evasion Suite** (`run_redteam_self_test`), testing obfuscated call chains, template bypasses, and UNC path traversals.
+7. **[7] Static Forensic Analyzers:** The gateway dispatches byte streams in parallel to four zero-execution engines—**Symbolic Bytecode VM** (call-chain & nested payload reconstruction), **GGUF & Template Audit** (SSTI & injection scanning), **Safetensors Auditor** (offset bounds & overlap verification), and **ONNX Wire Inspector** (external path traversal & custom operator checks).
+8. **[8] Triage Findings & Inventory Emission:** Analyzer results flow down into **Triage & Call Chains** (decompiled evidence and matched rule IDs), **AIBOM Inventory** (SHA-256 component manifests), and **Synthetic Test Lab** outputs.
+9. **[9] Isolated Allowlist Conversion:** When migrating clean legacy checkpoints, the **AI Agent** routes verified-safe targets into the **Allowlist Conversion Sandbox**, where the **Closed-Allowlist Unpickler** strips all non-tensor primitives before serialization.
+10. **[10] Hardened Output & Policy Gate:** Unsafe artifacts are halted at the **Pre-Flight Policy Gate**, while verified clean checkpoints emit post-validated **Verified Safetensors** paired with their cryptographic **AIBOM Inventory**.
 
 ---
 
